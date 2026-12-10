@@ -67,6 +67,7 @@
 - **[Ansys Composite PrepPost](https://www.ansys.com/)** - A tool for simulating composite material performance in aerospace designs.
 - **[PyNASTRAN](https://pynastran.readthedocs.io/)** - A Python interface for analyzing finite element models in NASTRAN.
 - **[LAMMPS](https://lammps.sandia.gov/)** - A molecular dynamics simulator for studying materials at the atomic level.
+- **[Resilios](https://resilios.com/)** - A free directory of space materials and components with NASA outgassing (TML/CVCM) and ESA ESCC qualification data per product.
 
 ## Aerospace Software and Tools
 
