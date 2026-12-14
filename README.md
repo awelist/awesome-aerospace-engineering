@@ -52,6 +52,7 @@
 - **[STK (Systems Tool Kit)](https://www.agi.com/products/stk)** - A commercial software for modeling and simulating space missions.
 - **[OREKIT](https://www.orekit.org/)** - A Java library for orbital mechanics and spacecraft navigation.
 - **[POLARIS](https://polaris.dreamchaser.space/)** - An open-source spacecraft mission planning tool.
+- **[sidus.tools](https://sidus.tools)** - Educational pure-SI calculators for orbital mechanics, propulsion, RF, and life support, in the browser.
 
 ## Propulsion Systems
 
