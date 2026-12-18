@@ -75,6 +75,7 @@
 - **[Kerbal Space Program (KSP)](https://www.kerbalspaceprogram.com/)** - A fun yet educational game for designing and flying spacecraft.
 - **[OpenRocket](https://openrocket.info/)** - A tool for designing and simulating model rockets.
 - **[Kerbal Wind Tunnel](https://github.com/evanlinde/kerbal-wind-tunnel)** - A wind tunnel simulator for Kerbal Space Program enthusiasts.
+- **[TraceLock LLP Forensics](https://github.com/pjrpjr/tracelock-llp-forensics)** - Zero-dependency aviation LLP Back-to-Birth/CSC (IATA Ed. 2, Sept 2026), FAA AC 43-9D dual-release validator, and fuzzy homoglyph SAIB 2026-11 / OC-EASA-2026002221 pre-audit screener.
 
 ## Open Datasets
 
