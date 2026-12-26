@@ -90,6 +90,7 @@
 - **[NASA Glenn Research Center Educational Materials](https://www.nasa.gov/centers/glenn/education/educational_materials.html)** - Resources for aerospace education and outreach.
 - **[Coursera: Introduction to Aerodynamics](https://www.coursera.org/learn/aerodynamics)** - A beginner-friendly course on aerodynamics.
 - **[YouTube: Aerospace Engineering Channels](https://www.youtube.com/)** - Channels like [Scott Manley](https://www.youtube.com/user/szyzyg) and [NASA's YouTube](https://www.youtube.com/user/NASAtelevision).
+- **[Sidechair: Flight Forces](https://sidechair.io/courses/flight-forces/)** - A free interactive 3D course that follows a two-stage rocket from launch to landing and explains the forces and systems behind each phase.
 
 ## Community and Forums
 
