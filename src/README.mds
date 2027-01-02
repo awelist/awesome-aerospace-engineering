@@ -62,6 +62,7 @@ toc = auto
     | - [OpenSky Network](https://opensky-network.org/) — Open-access data for air traffic and aircraft tracking.
     | - [Space-Track](https://www.space-track.org/) — Orbital data for satellites and space debris tracking.
     | - [AeroBench](http://aerobench.sourceforge.net/) — A dataset of aerodynamic benchmarks for research and validation.
+    | - [NomyParts open data](https://www.nomyparts.com/data/) – Open CC BY 4.0 dataset of drone and eVTOL components with sourced SI-unit specifications in CSV and JSON formats (DOI `10.5281/zenodo.24167633`).
   }
 
   section "Educational Resources" {
